@@ -26,10 +26,11 @@ def pruefe(url):
         erreichbar.labels(url=url).set(0)
         print(f"DOWN: {url} ist nicht erreichbar.({fehler})")
 
-start_http_server(8000)
+if __name__ == "__main__":
+    start_http_server(8000)
 
-while True:
-    print("--- Neue Runde ---")
-    for url in websites:
-        pruefe(url)
-    time.sleep(intervall)             
+    while True:
+        print("--- Neue Runde ---")
+        for url in websites:
+            pruefe(url)
+        time.sleep(intervall)             
