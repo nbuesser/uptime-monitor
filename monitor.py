@@ -33,4 +33,4 @@ if __name__ == "__main__":
         print("--- Neue Runde ---")
         for url in websites:
             pruefe(url)
-        time.sleep(intervall)             
+        time.sleep(intervall)
