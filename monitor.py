@@ -3,7 +3,7 @@ import time
 import requests
 from prometheus_client import Gauge, start_http_server
 
-websites = ["https://github.com", "https://gibt-es-nicht.example", "https://20min.ch"]
+websites = ["https://github.com", "https://gibt-es-nicht.example", "https://20min.ch", "https://blick.ch"]
 intervall = 30
 
 erreichbar = Gauge("website_erreichbar", "1 = erreichbar, 0 = nicht erreichbar", ["url"])
