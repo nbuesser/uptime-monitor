@@ -1,0 +1,10 @@
+groups:
+  - name: uptime
+    rules:
+      - alert: WebsiteOffline
+        expr: website_erreichbar == 0
+        for: 1m
+        labels:
+          severity: critical
+        annotations:
+          summary: "{{ $labels.url }} ist nicht erreichbar"
